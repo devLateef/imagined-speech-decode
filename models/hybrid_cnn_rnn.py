@@ -23,7 +23,7 @@ class HybridCNNRNN(nn.Module):
                  n_samples: int = 128,
                  n_classes: int = 9,
                  cnn_channels: int = 64,
-                 rnn_hidden: int = 128,
+                 rnn_hidden: int = 64,
                  dropout_rate: float = 0.3):
         super(HybridCNNRNN, self).__init__()
         
