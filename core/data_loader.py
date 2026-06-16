@@ -135,7 +135,7 @@ class EEGDataLoader:
             
             for csv_file in csv_files:
                 try:
-                    df = pd.read_csv(csv_file, header=None)
+                    df = pd.read_csv(csv_file, index_col=0)
                     eeg_data = df.values.T  # (channels, time)
                     
                     # Verify shape
