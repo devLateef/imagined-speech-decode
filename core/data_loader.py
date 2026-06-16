@@ -109,12 +109,12 @@ class EEGDataLoader:
         
         # Map band to folder name
         band_folder = {
-            'delta': 'Delta_Filtered',
-            'theta': 'Theta_Filtered',
-            'alpha': 'Alpha_Filtered',
-            'beta': 'Beta_Filtered',
-            'gamma': 'Gamma_Filtered'
-        }.get(use_filtered_band or 'raw', 'Raw_Data')
+            'delta': 'delta',
+            'theta': 'theta',
+            'alpha': 'alpha',
+            'beta': 'beta',
+            'gamma': 'gamma'
+        }.get(use_filtered_band or 'raw', 'raw')
         
         folder_path = data_path / band_folder
         
